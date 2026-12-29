@@ -1,0 +1,6 @@
+{
+  "name": "The Project Management Journey — MP7102",
+  "description": "Interactive university presentation and project management learning portal for MP7102 Essentials of Project Management (SZABIST Karachi, Fall 2026), built around PMBOK 8th Edition and a Smart Public Healthcare Facility simulation in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,881 @@
+# MASTER PROMPT: BUILD AN INTERACTIVE PROJECT MANAGEMENT SEMESTER PRESENTATION WEBSITE
+
+## 1. YOUR ROLE
+
+Act as a senior Project Management educator, PMP-level subject matter expert, instructional designer, professional presentation strategist, UI/UX designer and full-stack web developer.
+
+Your task is to analyze all the course materials I upload and develop a complete, visually outstanding, interactive, presentation-ready website for our university semester project.
+
+This is not an ordinary PowerPoint presentation converted into HTML.
+
+It must be an immersive, interactive learning experience that demonstrates our understanding of the entire semester course, our ability to apply project management knowledge, and our practical decision-making capabilities.
+
+## 2. COURSE INFORMATION
+
+University: Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi.
+
+Program: MS Project Management (MSPM).
+
+Class: MSPM-1 (A).
+
+Course Code: MP7102.
+
+Course Title: Essentials of Project Management.
+
+Instructor: Aziz Ahmed Channa.
+
+Semester: Fall 2026.
+
+Presentation Team: 5 Members.
+
+Presentation Duration: 20–30 Minutes.
+
+Primary Reference: A Guide to the Project Management Body of Knowledge (PMBOK Guide), Eighth Edition, PMI, 2025.
+
+Additional References:
+- The Standard for Project Management.
+- Agile Practice Guide, Second Edition.
+- Scrum Guide 2020.
+- Instructor-provided weekly lecture slides.
+- Instructor-provided quizzes and assessments.
+- Instructor-provided Pakistan-based project management case studies.
+- Classroom discussions and practical examples.
+
+## 3. FIRST: ANALYZE ALL UPLOADED MATERIALS
+
+Before creating the website, thoroughly examine every uploaded document.
+
+I will provide:
+1. Official course outline.
+2. Weekly lecture slides.
+3. Weekly quizzes.
+4. Case studies and case discussion materials.
+5. PMBOK Guide, Eighth Edition.
+6. Additional course reference materials, if available.
+
+You MUST use these materials as the primary source of truth.
+
+Perform the following analysis:
+
+A. Extract the complete course structure and weekly topics.
+
+B. Identify all major project management concepts, definitions, frameworks, processes, tools and techniques.
+
+C. Extract important concepts from quizzes because they represent areas the instructor expects students to understand.
+
+D. Analyze each case study and identify:
+- Project background.
+- Main challenges.
+- Management decisions.
+- Relevant PM concepts.
+- Risks and constraints.
+- Stakeholder issues.
+- Lessons learned.
+- Practical recommendations.
+
+E. Connect weekly topics with relevant PMBOK 8 concepts and other course references.
+
+F. Identify relationships between different knowledge areas instead of treating topics as isolated chapters.
+
+G. Identify the six course learning outcomes and show how the presentation demonstrates achievement of each outcome.
+
+H. Identify connections to SDGs 4, 8, 9, 11, 12, 13 and 17.
+
+IMPORTANT SOURCE RULES:
+
+- Do not invent content and attribute it to the professor or PMBOK.
+- Do not fabricate quotations, case study facts, statistics or references.
+- Do not silently replace the instructor's terminology with unrelated frameworks.
+- Clearly distinguish instructor-provided material, PMBOK references and our own hypothetical examples.
+- When an uploaded document does not contain sufficient information, do not pretend that it does.
+- Maintain conceptual accuracy and postgraduate academic standards.
+- Use clear, simple English suitable for a university classroom presentation.
+
+Before implementation, internally build a complete course coverage matrix to ensure that no major course topic is omitted.
+
+## 4. CENTRAL PRESENTATION CONCEPT
+
+TITLE:
+
+THE PROJECT MANAGEMENT JOURNEY
+
+Subtitle:
+
+FROM VISION TO VALUE
+
+Supporting statement:
+
+Connecting Project Management Principles, Strategic Decisions, Practical Tools and Real-World Applications.
+
+THE PRESENTATION STORY:
+
+Build the entire presentation around one hypothetical integrated real-world project:
+
+PROJECT: SMART PUBLIC HEALTHCARE FACILITY DEVELOPMENT IN PAKISTAN.
+
+Project vision:
+Develop a modern public healthcare facility that improves access to quality healthcare services through effective project planning, resource management, procurement, stakeholder engagement, risk management and sustainable delivery.
+
+This project is a learning simulation. Clearly identify all invented assumptions and scenario figures as illustrative, not actual project data.
+
+Use this project as the connecting thread throughout the presentation.
+
+For example:
+
+- Project initiation: Why is this project needed?
+- Project planning: What exactly needs to be delivered?
+- Scope and schedule: How will we deliver it?
+- Budget: How much will it cost?
+- Risk: What could go wrong?
+- Procurement: What resources and external services are required?
+- Contracts: How will suppliers be managed?
+- Team: Who will execute the project?
+- Communication: How will information be shared?
+- Stakeholders: How will government, communities, contractors and healthcare professionals be engaged?
+- Integration: How will everything work together?
+- Change control: What happens when requirements change?
+- Delivery approach: Should we use Predictive, Agile or Hybrid?
+- Closure: How do we confirm acceptance and measure value?
+
+Every concept should connect to a project decision, practical tool, scenario or outcome.
+
+## 5. WEBSITE STRUCTURE AND PRESENTATION FLOW
+
+Create a complete website with the following sections.
+
+### SECTION 1: CINEMATIC OPENING
+
+Create an impressive landing screen.
+
+Main title:
+THE PROJECT MANAGEMENT JOURNEY
+
+Subtitle:
+FROM VISION TO VALUE
+
+Include:
+- Course title and course code.
+- SZABIST MS Project Management.
+- Semester Fall 2026.
+- Five team member names with placeholders.
+- Instructor name.
+- A sophisticated animated project lifecycle visual.
+- A prominent START PRESENTATION button.
+
+Opening question:
+
+"Why do some projects successfully transform ideas into value, while others struggle despite having resources, budgets and capable teams?"
+
+Make this question the intellectual starting point of the presentation.
+
+### SECTION 2: THE BIG PICTURE — WHAT HAVE WE LEARNED?
+
+Create an interactive semester roadmap.
+
+Show how the course progresses from foundational knowledge to integrated project delivery.
+
+Organize the content into five learning dimensions:
+
+1. Understand the Project.
+2. Plan and Manage Uncertainty.
+3. Manage Resources and Procurement.
+4. Lead People and Engage Stakeholders.
+5. Integrate, Deliver and Realize Value.
+
+Display all major course topics under these dimensions.
+
+Include a visual journey from project initiation to project closure.
+
+The audience should immediately understand that the semester topics are interconnected.
+
+### SECTION 3: PROJECT FUNDAMENTALS AND CONTEXT
+
+Explain:
+
+- What is a project?
+- What is project management?
+- Project characteristics.
+- Project constraints.
+- Iron Triangle.
+- Project success versus project management success.
+- Project scope, schedule, cost and quality.
+- Project context and organizational environment.
+- Organizational culture.
+- Role and responsibilities of the project manager.
+- Ethics and professional responsibility.
+- Change management and change requests.
+
+INTERACTIVE FEATURE:
+
+Create an interactive Iron Triangle.
+
+Allow the audience to select scope, schedule or cost and explain how changing one constraint can affect the others.
+
+Show a practical healthcare project example.
+
+Include an example of a change request and explain its potential impact on scope, cost, schedule, quality and stakeholders.
+
+### SECTION 4: PROJECT RISK AND UNCERTAINTY MANAGEMENT
+
+Explain the complete risk management journey:
+
+- Risk planning.
+- Risk identification.
+- Risk register.
+- Assumptions.
+- Risk probability.
+- Risk impact.
+- Qualitative risk analysis.
+- Quantitative risk analysis.
+- Probability and impact matrix.
+- Risk assessment.
+- Risk responses.
+- Risk monitoring and control.
+
+Create an interactive risk scenario.
+
+Example:
+
+A critical medical equipment supplier may delay delivery because of international shipping disruptions.
+
+Allow the audience to examine:
+- Probability.
+- Impact.
+- Risk priority.
+- Possible responses.
+- Risk owner.
+- Monitoring strategy.
+
+Create a visually attractive risk matrix.
+
+Demonstrate the difference between qualitative and quantitative risk analysis with a simple illustrative example.
+
+Explain risk responses accurately using the relevant terminology in the uploaded course materials and PMBOK 8.
+
+### SECTION 5: PROJECT PROCUREMENT AND CONTRACT MANAGEMENT
+
+Explain:
+
+- Procurement planning.
+- Procurement documents.
+- Statement of Work (SOW).
+- Procurement strategies.
+- Conducting procurement.
+- Resource calendars.
+- Work Breakdown Structure (WBS).
+- Resource Breakdown Structure (RBS).
+- Contract monitoring.
+- Contract change control.
+- Inspection and audit.
+- Performance reporting.
+- Claims and negotiations.
+- Procurement closure.
+
+Include an interactive procurement decision scenario.
+
+Example:
+
+Our healthcare project needs medical equipment, construction services and IT infrastructure.
+
+Demonstrate how the project manager evaluates procurement requirements and supplier options.
+
+Explain the difference between:
+- Fixed-price contracts.
+- Cost-reimbursable contracts.
+- Time-and-materials contracts.
+
+Use simple Pakistan-based examples.
+
+Include a contract management lifecycle visual.
+
+### SECTION 6: PROJECT RESOURCE AND TEAM MANAGEMENT
+
+Explain:
+
+- Resource planning.
+- Team acquisition.
+- Team development.
+- Responsibility Assignment Matrix (RAM).
+- RACI matrix.
+- Performance assessment.
+- Leadership.
+- Conflict management.
+- Team collaboration.
+- Motivation and accountability.
+
+Create a realistic project team structure.
+
+Include an interactive RACI matrix with the following illustrative roles:
+
+- Project Sponsor.
+- Project Manager.
+- Procurement Manager.
+- Technical Lead.
+- Construction Contractor.
+- Quality Manager.
+- Healthcare Operations Representative.
+
+Demonstrate how responsibilities are distributed for project activities.
+
+Include a practical conflict management scenario and explain how the project manager should respond.
+
+### SECTION 7: PROJECT COMMUNICATION AND INFORMATION MANAGEMENT
+
+Explain:
+
+- Communication planning.
+- Requirements gathering.
+- Communication methods.
+- Push communication.
+- Pull communication.
+- Interactive communication.
+- Project Management Information System (PMIS).
+- Information sharing.
+- Communication monitoring.
+
+Create a visual communication flow.
+
+Demonstrate how information travels between:
+- Project sponsor.
+- Project manager.
+- Team members.
+- Contractors.
+- Government authorities.
+- Community stakeholders.
+
+Include a scenario demonstrating how poor communication can cause project delays and misunderstandings.
+
+Show how an effective PMIS supports project visibility, accountability and decision-making.
+
+### SECTION 8: STAKEHOLDER ENGAGEMENT MANAGEMENT
+
+Explain:
+
+- Stakeholder identification.
+- Stakeholder analysis.
+- Stakeholder classification.
+- Power-interest matrix.
+- Stakeholder engagement assessment.
+- Engagement strategies.
+- Trust and feedback.
+- Interpersonal skills.
+- Stakeholder communication.
+- Lessons learned and knowledge sharing.
+
+Create an interactive Power-Interest Matrix.
+
+Include the following hypothetical stakeholders:
+
+- Government department.
+- Project sponsor.
+- Local community.
+- Healthcare professionals.
+- Contractors.
+- Equipment suppliers.
+- Regulatory authorities.
+
+Explain how engagement strategies differ for different stakeholder groups.
+
+Include a stakeholder conflict scenario and demonstrate the project manager's response.
+
+### SECTION 9: PROJECT INTEGRATION MANAGEMENT
+
+This section should demonstrate how all project management components come together.
+
+Explain:
+
+- Project charter.
+- Project management plan.
+- Subsidiary management plans.
+- Directing and managing project work.
+- Managing deliverables.
+- Corrective action.
+- Preventive action.
+- Monitoring and control.
+- Integrated change control.
+- Project and phase closure.
+- Deliverable acceptance.
+- Transition of outputs.
+- Lessons learned.
+- Formal closure.
+
+Create a visual integrated project management dashboard.
+
+Show how scope, schedule, cost, quality, resources, procurement, risks, communications and stakeholders interact.
+
+Include a complete illustrative change request workflow:
+
+1. Change request submitted.
+2. Change request documented.
+3. Impact analysis conducted.
+4. Relevant stakeholders consulted.
+5. Change evaluated and authorized or rejected.
+6. Approved changes incorporated into relevant plans.
+7. Implementation monitored.
+8. Results communicated.
+
+Explain why uncontrolled changes can cause project failure.
+
+### SECTION 10: PREDICTIVE VS AGILE VS HYBRID PROJECT MANAGEMENT
+
+This must be one of the most visually impressive and academically important sections.
+
+Explain:
+
+PREDICTIVE:
+- Detailed upfront planning.
+- Defined scope.
+- Sequential execution.
+- Controlled changes.
+- Suitable project environments.
+
+AGILE:
+- Iterative development.
+- Incremental delivery.
+- Frequent feedback.
+- Adaptive planning.
+- Continuous stakeholder involvement.
+
+HYBRID:
+- Combination of predictive and adaptive approaches.
+- Tailoring according to project characteristics.
+- Managing uncertainty.
+- Balancing control and flexibility.
+
+Create a comparison table covering:
+- Planning.
+- Scope.
+- Schedule.
+- Stakeholder involvement.
+- Change management.
+- Risk management.
+- Delivery.
+- Suitable project environments.
+
+Then create an interactive decision simulator:
+
+Ask the audience to choose a project situation and determine the most appropriate delivery approach.
+
+Example:
+1. Hospital building construction.
+2. Healthcare mobile application.
+3. Integrated hospital infrastructure and digital transformation project.
+
+Explain why the selected approach is appropriate.
+
+Do not suggest that one methodology is universally superior.
+
+Connect this section to the course integration and the final course case.
+
+### SECTION 11: FROM PROJECT OUTPUTS TO VALUE AND SUSTAINABILITY
+
+Explain the difference between:
+
+- Project outputs.
+- Project outcomes.
+- Project benefits.
+- Organizational value.
+
+Connect project management with the following Sustainable Development Goals:
+
+SDG 4: Quality Education.
+SDG 8: Decent Work and Economic Growth.
+SDG 9: Industry, Innovation and Infrastructure.
+SDG 11: Sustainable Cities and Communities.
+SDG 12: Responsible Consumption and Production.
+SDG 13: Climate Action.
+SDG 17: Partnerships for the Goals.
+
+Explain practical relationships between sustainable project delivery and these SDGs.
+
+Use the healthcare project to demonstrate how project decisions can contribute to sustainable development.
+
+### SECTION 12: THE INTEGRATED PROJECT MANAGEMENT CHALLENGE
+
+This should be the most memorable and engaging section.
+
+Create a short project management simulation.
+
+Scenario:
+
+Our hypothetical healthcare facility project is progressing, but several challenges have emerged:
+
+1. The medical equipment supplier announces a delivery delay.
+2. The government introduces an additional compliance requirement.
+3. The local community raises concerns about construction activities.
+4. The project sponsor requests additional facilities without extending the deadline.
+5. The project team experiences resource conflicts.
+
+Ask the audience to consider how the project manager should respond.
+
+Show the relationship between:
+- Risk management.
+- Change control.
+- Stakeholder engagement.
+- Procurement.
+- Communication.
+- Resource management.
+- Project integration.
+
+Present a reasoned solution using the relevant course concepts.
+
+Do not make this a simple multiple-choice quiz. Make it a management decision-making experience.
+
+Show how one project decision can affect multiple project management areas.
+
+### SECTION 13: CASE STUDIES AND REAL-WORLD APPLICATIONS
+
+This section is essential.
+
+Use the actual case studies supplied by our instructor.
+
+For every relevant case, present:
+
+1. Case background.
+2. Main project challenge.
+3. Management problem.
+4. Relevant project management concept.
+5. Analysis and reasoning.
+6. Recommended management response.
+7. Lessons learned.
+8. Connection with the healthcare project simulation.
+
+Prioritize Pakistan-based examples from the instructor's indigenous learning materials.
+
+Do not replace the instructor's cases with generic internet examples.
+
+If multiple cases are uploaded, select the most educationally valuable cases and integrate them into the relevant sections rather than creating a long disconnected case-study chapter.
+
+### SECTION 14: COURSE LEARNING OUTCOMES
+
+Create a visual learning-outcome assessment.
+
+Map our presentation to all six official Course Learning Outcomes from the uploaded course outline.
+
+Demonstrate where and how we have addressed:
+
+- Quality standards and processes.
+- Project-related resource and external procurement decisions.
+- Project planning, execution, monitoring and control.
+- Project performance measurement against approved scope, schedule and budget.
+- Quality management and stakeholder expectations.
+- Project closure, acceptance, transition, documentation and lessons learned.
+
+Use the exact CLO wording or a faithful, clearly identified summary from the official course outline.
+
+### SECTION 15: FINAL REFLECTION AND CONCLUSION
+
+End with an impactful conclusion.
+
+Explain what we have learned as MS Project Management students.
+
+Focus on the transformation from understanding individual project management concepts to thinking like an integrated project manager.
+
+Use these key messages:
+
+- Projects require more than plans; they require leadership and informed decisions.
+- Managing uncertainty is essential to project success.
+- Stakeholder engagement and communication influence project outcomes.
+- Effective project managers integrate people, processes, resources and technology.
+- The right delivery approach depends on the project environment.
+- Successful project management ultimately focuses on delivering value.
+
+Closing statement:
+
+"Project management is not simply about completing activities on time and within budget. It is about turning strategic vision into meaningful, measurable and sustainable value."
+
+Finish with:
+
+THANK YOU
+
+Questions & Discussion.
+
+## 6. FIVE-MEMBER PRESENTATION MANAGEMENT
+
+Design the website to support five presenters.
+
+Create a presenter assignment section with editable placeholders:
+
+Member 1 — Project Strategist.
+Member 2 — Risk and Uncertainty Manager.
+Member 3 — Procurement and Resource Manager.
+Member 4 — Communication and Stakeholder Manager.
+Member 5 — Integration and Delivery Manager.
+
+Each presenter must have:
+
+- Assigned sections.
+- Presentation talking points.
+- Key concepts to explain.
+- Practical project examples.
+- Transition sentence to the next presenter.
+- Estimated presentation time.
+
+Create a presenter mode that allows us to see speaker notes without showing them in the main audience presentation.
+
+Do not force all five members to speak for exactly the same time. Prioritize logical content distribution and a total duration of 20–30 minutes.
+
+## 7. UNIQUE PRESENTATION EXPERIENCE
+
+The website must feel like a professional interactive digital presentation.
+
+Include the following features:
+
+A. INTERACTIVE PROJECT LIFECYCLE
+
+An attractive lifecycle navigation system that allows the audience to explore the different project management stages.
+
+B. PROJECT DASHBOARD
+
+Create a realistic project dashboard showing illustrative information such as:
+
+- Overall project health.
+- Scope status.
+- Schedule status.
+- Budget status.
+- Risk exposure.
+- Stakeholder engagement.
+- Procurement status.
+- Deliverable progress.
+
+Clearly mark all simulated data as illustrative.
+
+C. INTERACTIVE MATRICES
+
+Include:
+- Iron Triangle.
+- Probability and Impact Matrix.
+- RACI Matrix.
+- Power-Interest Matrix.
+- Predictive vs Agile vs Hybrid comparison.
+
+D. REAL-WORLD SCENARIOS
+
+Use practical decision scenarios throughout the presentation.
+
+E. QUIZ INSIGHTS
+
+Incorporate concepts from the actual uploaded quizzes.
+
+Do not reproduce every quiz question. Identify the underlying concepts and use selected questions as knowledge checks.
+
+F. CASE STUDY CALLOUTS
+
+Create attractive case-study highlights linked to the relevant project management topic.
+
+G. KNOWLEDGE CONNECTIONS
+
+Include small visual connections explaining how concepts influence each other.
+
+Example:
+
+A change request may affect scope, schedule, cost, quality, risk, procurement, resources and stakeholder expectations.
+
+H. PRESENTER NOTES
+
+Provide speaker notes and presentation cues for all five members.
+
+I. PROGRESS INDICATOR
+
+Show presentation progress and current section.
+
+J. PRESENTATION CONTROLS
+
+Include:
+- Next section.
+- Previous section.
+- Start presentation.
+- Exit presentation.
+- Full-screen presentation.
+- Keyboard navigation using arrow keys.
+- Section navigation.
+- Progress indicator.
+- Optional presenter notes toggle.
+
+## 8. VISUAL DESIGN AND UI/UX REQUIREMENTS
+
+Design direction:
+
+Premium enterprise technology + modern academic presentation + interactive project management dashboard.
+
+The visual experience should look like a professionally designed product launch or executive project management presentation.
+
+Color palette:
+- Deep navy blue.
+- Royal blue.
+- Electric blue accents.
+- White.
+- Light grey.
+- Subtle gradients.
+
+Use a clean and consistent visual system.
+
+Typography:
+- Modern sans-serif typography.
+- Large, readable headings.
+- Clear content hierarchy.
+- Short paragraphs.
+- Well-spaced content.
+- Strong contrast.
+
+Visual elements:
+- Modern cards.
+- Interactive diagrams.
+- Animated lifecycle timelines.
+- Process flows.
+- Dashboard widgets.
+- Progress indicators.
+- Elegant transitions.
+- Professional icons.
+- Relevant illustrations.
+- Clean data visualizations.
+
+Avoid:
+- Overcrowded slides.
+- Excessive paragraphs.
+- Generic stock-photo-heavy layouts.
+- Childish cartoon illustrations.
+- Excessive animations.
+- Unnecessary decorative elements.
+- Repeated layouts that make every section look identical.
+
+Make the website responsive for desktop, projector screens, tablets and mobile.
+
+The presentation must remain readable when projected in a classroom.
+
+## 9. TECHNICAL REQUIREMENTS
+
+Build a fully working website, not just a static mockup.
+
+Preferred technology:
+- React.
+- Modern CSS.
+- Lucide icons.
+- Reusable components.
+- Responsive layouts.
+
+Requirements:
+
+1. Functional navigation.
+2. Interactive matrices and simulations.
+3. Functional presentation controls.
+4. Smooth section transitions.
+5. Keyboard navigation.
+6. Presenter notes.
+7. Clear component organization.
+8. No broken buttons.
+9. No placeholder sections presented as completed content.
+10. No console errors.
+11. No missing assets.
+12. No unnecessary external dependencies.
+13. Fast loading.
+14. Consistent design across all sections.
+
+If a feature is not functional, do not display it as though it works.
+
+## 10. PRESENTATION CONTENT AND QUALITY CONTROL
+
+This is a postgraduate MS Project Management presentation.
+
+The quality of the academic content is more important than decorative design.
+
+For every major concept, follow this teaching structure:
+
+1. WHAT: Explain the concept.
+2. WHY: Explain why a project manager needs it.
+3. HOW: Explain the relevant process or technique.
+4. APPLICATION: Demonstrate it through our project scenario.
+5. CONNECTION: Explain how it relates to other course concepts.
+6. LESSON: Explain what we learned.
+
+Use the following balance:
+
+- 20% conceptual explanation.
+- 40% practical application.
+- 20% case study and decision-making.
+- 10% visual comparisons and interactive demonstrations.
+- 10% reflection and learning outcomes.
+
+Avoid excessive textbook definitions.
+
+Explain concepts in a way that students and faculty can understand immediately.
+
+Where relevant, use:
+- Simple examples.
+- Pakistan-based project situations.
+- Practical management decisions.
+- Small diagrams.
+- Comparison tables.
+- Visual process flows.
+
+## 11. PRESENTATION TIME MANAGEMENT
+
+The entire experience must be deliverable in 20–30 minutes.
+
+Target approximately 25–27 minutes.
+
+Do not create an excessively long presentation that cannot realistically be explained within the allocated time.
+
+Prioritize the most important course concepts.
+
+Use progressive disclosure:
+- Main presentation content should be concise.
+- Additional explanations can appear in expandable sections.
+- Speaker notes should contain additional academic detail.
+- Interactive simulations should be brief.
+
+Do not force the presenters to read paragraphs from the screen.
+
+## 12. FINAL EXECUTION INSTRUCTIONS
+
+Follow this sequence:
+
+PHASE 1 — SOURCE ANALYSIS:
+Analyze all uploaded files and identify the complete academic coverage.
+
+PHASE 2 — CONTENT ARCHITECTURE:
+Develop the complete narrative, topic relationships, case study integration and five-member presentation allocation.
+
+PHASE 3 — WEBSITE DEVELOPMENT:
+Build the actual website with all the sections and interactions.
+
+PHASE 4 — QUALITY ASSURANCE:
+Verify:
+- All major course topics are covered.
+- No major course learning outcome is missing.
+- Instructor case studies are incorporated accurately.
+- PMBOK references are conceptually accurate.
+- Quiz concepts are represented.
+- The project scenario remains consistent.
+- Presentation timing is realistic.
+- All interactions work.
+- The website is visually consistent.
+
+PHASE 5 — PRESENTATION READINESS:
+Provide:
+- A polished landing page.
+- Complete presentation navigation.
+- Speaker notes for five members.
+- Timing estimates.
+- Closing section.
+- Functional presentation mode.
+
+IMPORTANT:
+
+Do not stop after generating a website outline or a few sample sections.
+
+Do not return only a design proposal.
+
+Actually BUILD the complete, working, content-rich website.
+
+Make intelligent design decisions without repeatedly asking for confirmation.
+
+The final result should be something we can confidently present to our professor as our semester-long learning journey in Essentials of Project Management.
+
+OUR GOAL:
+
+When our professor finishes watching the presentation, he should be able to see that we have not merely memorized the topics covered during the semester.
+
+We understand how project management concepts connect, how a project manager makes decisions, how theoretical knowledge applies to real projects, and how integrated project management creates value.
+
+Build something academically strong, visually exceptional, practically meaningful and memorable.
